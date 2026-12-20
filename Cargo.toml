@@ -1,0 +1,21 @@
+[package]
+name = "harness"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+axum = { version = "0.8", default-features = false, features = ["http1", "query", "tokio"] }
+eventsource-stream = "0.2"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+openidconnect = { version = "4", default-features = false }
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "json", "form", "stream"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+tokio = { version = "1", features = ["macros", "rt", "net", "signal", "sync", "time"] }
+uuid = { version = "1", features = ["v4"] }
+webbrowser = "1"
+
+[dev-dependencies]
+rsa = "0.9"
